@@ -26,14 +26,3 @@ allow-sneaking: false
 
 - **支持版本**: Minecraft 1.13+ (使用 BlockData API)
 - **依赖环境**: Java 21+, Spigot/Paper API
-- **项目包名**: `cn.lemwood`
-
-## 开发与编译
-
-项目使用 Maven 进行管理：
-
-```bash
-mvn clean package
-```
-
-编译后的插件将生成在 `target` 目录下。
