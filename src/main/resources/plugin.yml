@@ -1,0 +1,6 @@
+name: Doubledoor
+version: 1.0
+main: cn.lemwood.Doubledoor
+api-version: 1.13
+authors: [Lemwood]
+description: 一个简单的木质双开门插件。

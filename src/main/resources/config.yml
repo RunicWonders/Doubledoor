@@ -1,0 +1,13 @@
+# 是否允许不同材质的木门进行双开
+# 如果设置为 true，橡木门和云杉门放在一起也能双开
+# 如果设置为 false，只有相同材质的门才能双开
+allow-different-materials: true
+
+# 是否允许红石信号触发双开门
+# 如果设置为 true，当一扇门被红石（如压力板、按钮、拉杆）激活时，另一扇门也会同步
+# 注意：这可能会影响某些红石生电设施，默认为 false
+enable-redstone: false
+
+# 是否允许玩家在潜行时触发双开门
+# 如果设置为 false，玩家潜行右键只会操作单扇门，默认为 false
+allow-sneaking: false
